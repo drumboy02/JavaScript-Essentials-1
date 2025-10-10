@@ -88,7 +88,7 @@ let userInput = prompt(
 );
 
 if (userInput === "1" || userInput === "first") {
-    alert(showContact(contacts, 1));
+    alert(showContact(contacts, 0));
 } else if (userInput === "2" || userInput === "last") {
     last = contacts.length - 1;
     alert(showContact(contacts, contacts.length - 1));
